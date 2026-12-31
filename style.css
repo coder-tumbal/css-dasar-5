@@ -1,0 +1,43 @@
+table {
+    border-collapse: collapse;
+    padding: 2px;
+    width: 100%;
+}
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+th {
+    background-color: teal;
+    color: white;
+}
+tr:nth-child(even) {
+    background-color: #e2e8f0;
+}
+tr:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+form {
+width: 280px;
+}
+input, button {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+}
+input:focus {
+    border-color: teal;
+    background-color: #ecfeff;
+    outline: none;
+}
+button {
+    background-color: teal;
+    color: white;
+}
+button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
